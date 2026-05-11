@@ -5,7 +5,7 @@ services:
     image: postgrest/postgrest:v12.2.3
     envVars:
       - key: PGRST_DB_URI
-        value: postgres://USERNAME:PASSWORD@IP_SERVER_KAMU:5432/NAMA_DATABASE
+        value: postgres://sim:2025@sim@36.93.144.89:22/mysimpatdaok
       - key: PGRST_DB_SCHEMA
         value: public
       - key: PGRST_DB_ANON_ROLE
