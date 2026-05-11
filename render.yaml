@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: postgrest-api
+    runtime: docker
+    image: postgrest/postgrest:v12.2.3
+    envVars:
+      - key: PGRST_DB_URI
+        value: postgres://USERNAME:PASSWORD@IP_SERVER_KAMU:5432/NAMA_DATABASE
+      - key: PGRST_DB_SCHEMA
+        value: public
+      - key: PGRST_DB_ANON_ROLE
+        value: anon
+      - key: PGRST_OPENAPI_SERVER_PROXY_URI
+        value: https://postgrest-api.onrender.com
+      - key: PGRST_LOG_LEVEL
+        value: info
